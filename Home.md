@@ -1,6 +1,6 @@
 # Neck_Veins_Web wiki
 
-Večina delov uporabniškega vemsnika, ki niso bili potrebni so bili sproti zakomentirani. 
+Večina delov uporabniškega vmesnika, ki niso bili potrebni so bili sproti zakomentirani. 
 
 ### Loader.js
 Ko v meniju izberemo opcijo za importanje novega objekta bo ta skripta naložila ta objekt. 
