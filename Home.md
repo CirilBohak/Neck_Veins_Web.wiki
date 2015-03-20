@@ -17,8 +17,12 @@ Iz [tega](http://stackoverflow.com/questions/26607094/three-js-objloader-load-to
 Z BufferGeometry je zato tudi malo težje delati saj je treba pridobiti vse iz atributov. Zato je tak prikaz najbolj primeren za statične objekte, ki ne potrebujejo preveč manipulacije same geometrije.
 Ko sem dobil vertexe sem izračunal njihovo povprečje in jih za negativno vrednost te točke premaknil do centra.
 
+### Back side
+Pogled sem spremenil na BackSide preprosto z dodelitvijo vrednosti THREE.BackSide spremenljivki material.side.
+
+### Onemogoči izbiro modela
+V Editor.js se nahajajo tri različne select funkcije ki sem jih zakomentiral. 
+
 #TO-DO
-* spremeni pogled na back faces
 * uporaba različnih senčilnikov
 * možnost implementacije subdiv-a, ki je v originalni aplikacij
-* skrij manipulatorje in onemogoči izbiro modela
