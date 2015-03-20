@@ -26,3 +26,4 @@ V Editor.js se nahajajo tri različne select funkcije ki sem jih zakomentiral.
 #TO-DO
 * uporaba različnih senčilnikov
 * možnost implementacije subdiv-a, ki je v originalni aplikacij
+* možnost rotiranja kamere kot v desktop appu.
