@@ -32,3 +32,4 @@ V Editor.js se nahajajo tri različne select funkcije ki sem jih zakomentiral.
 * premik luči na lokacijo kamere 
 * rotiraj model v takšen položaj kot v desktop appu
 * poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
+* spremeni wiki v ingliš
