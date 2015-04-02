@@ -1,13 +1,10 @@
 # Neck_Veins_Web wiki
 
-Večina delov uporabniškega vmesnika, ki niso bili potrebni so bili sproti zakomentirani. 
+The UI parts that were not needed, were commented in the code.
 
 ## Loader.js
-### Barva
-Ko v meniju izberemo opcijo za importanje novega objekta bo ta skripta naložila ta objekt. 
-V primeru ko je ta objekt obj je bila spremenjena tako da mu takoj doda rdečo barvo in point ligh v sceno.
-Pri samem dodajanju materila uporabim funkcijo traverse, ki je bila najdena v tem
-[stackoverflow odgovoru](http://stackoverflow.com/questions/16491238/three-js-assign-material-color-to-object)
+### Colors
+This script will import an object, when a user selects the import option from the menu. If the imported object type equals .obj we change the color and add a point light to the scene. We use the "traverse" function to change the object color. More about this can be found on this [stackoveflow post](http://stackoverflow.com/questions/16491238/three-js-assign-material-color-to-object).
 
 ### Traverse
 Traverse se dejansko sprehaja po vseh otroških elementih importiranega objekta in vsakega vrne. Ko pridemo do tistega dela ki ga potrebujemo (v našem primeru je to mesh in nato geometry) ga predelamo in gremo naprej. 
