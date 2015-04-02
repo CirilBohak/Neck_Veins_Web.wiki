@@ -9,10 +9,8 @@ This script will import an object, when a user selects the import option from th
 ### Traverse
 The traverse function iterates through all of the child elements of an object and returns each one of them (it gives us access to each one of them). When we find the child element we need (in our case the child elements needed are mesh and geometry), we select it and change it and than continue with or iteration.  
 
-### Pozicioniranje
-Iz [tega](http://stackoverflow.com/questions/26607094/three-js-objloader-load-to-geometry-manipulate-then-save-to-buffergeometry) odgovora sem izvedel, da dejansko obj loader hrani podatke v [BufferGeometry](http://threejs.org/docs/#Reference/Core/BufferGeometry), ki je veliko bolj primeren za pošiljanje podatkov v GPU. POdatke hrani v obliki atributov znotraj "bufferjev" (razlog zakaj zmanjša ceno pošiljanja podatkov v GPU).
-Z BufferGeometry je zato tudi malo težje delati saj je treba pridobiti vse iz atributov. Zato je tak prikaz najbolj primeren za statične objekte, ki ne potrebujejo preveč manipulacije same geometrije.
-Ko sem dobil vertexe sem izračunal njihovo povprečje in jih za negativno vrednost te točke premaknil do centra.
+### Position
+I found out the obj loader actually saves the data loaded to a [BufferGeometry](http://threejs.org/docs/#Reference/Core/BufferGeometry) format from [this stackoverflow answer](http://stackoverflow.com/questions/26607094/three-js-objloader-load-to-geometry-manipulate-then-save-to-buffergeometry). This format is a lot better for sending data to the GPU. The data is stored in form of attributes inside of buffers (also the reason why it's better for sending data to the GPU, and the reason why it's slightly more complicated to work with this kind of format). It's the best format for statis bojects. When we get the vertex list, we calculate their average and than move every vertex for the negative value of the average.
 
 ### Back side
 Pogled sem spremenil na BackSide preprosto z dodelitvijo vrednosti THREE.BackSide spremenljivki material.side.
