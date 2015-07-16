@@ -27,4 +27,3 @@ The Editor.js file has three different selection functions which we had to comme
 * premik luči na lokacijo kamere 
 * rotiraj model v takšen položaj kot v desktop appu
 * poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
-* spremeni wiki v ingliš
