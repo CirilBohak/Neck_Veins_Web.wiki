@@ -18,6 +18,12 @@ We change the view to BackSide simply by applying the value THREE.BackSide to th
 ### Disable selection
 The Editor.js file has three different selection functions which we had to comment. 
 
+### Light follows camera and is behind it
+We set the position of the camera in the Viewport.js file in the signals.cameraChanged.add(). You can get
+the camera look at vector by using [vector.applyQuaternion](http://threejs.org/docs/#Reference/Math/Vector3) and [camera.quaternion](http://threejs.org/docs/#Reference/Math/Quaternion). We subtract the cameras look at vector multiplied by a constant (in our case a 10) from the cameras current position.
+We do that for x, y and z values and set them as the new position values of our scene light by using position.set().
+The default position of the light also needs a small change. We have to add a constant to the z position to position the light behind the camera.
+
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
@@ -26,5 +32,3 @@ The Editor.js file has three different selection functions which we had to comme
 5. gumb za reset kamere
 6. rotiraj model v takšen položaj kot v desktop appu
 7. poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
-8. luč sledi kameri
-   1. skrij wireframe luči
