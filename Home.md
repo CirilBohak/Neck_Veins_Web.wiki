@@ -19,12 +19,12 @@ We change the view to BackSide simply by applying the value THREE.BackSide to th
 The Editor.js file has three different selection functions which we had to comment. 
 
 #TO-DO
-* uporaba različnih senčilnikov
-* možnost implementacije subdiv-a, ki je v originalni aplikacij
-* možnost premikanja kamere kot v desktop appu.
-* handlanje shortcuts
-* gumb za reset kamere
-* rotiraj model v takšen položaj kot v desktop appu
-* poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
-* luč sledi kameri
+1. uporaba različnih senčilnikov
+2. možnost implementacije subdiv-a, ki je v originalni aplikacij
+3. možnost premikanja kamere kot v desktop appu.
+4. handlanje shortcuts
+5. gumb za reset kamere
+6. rotiraj model v takšen položaj kot v desktop appu
+7. poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
+8. luč sledi kameri
 ⋅⋅* skrij wireframe luči
