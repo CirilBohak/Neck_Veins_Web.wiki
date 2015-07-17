@@ -22,7 +22,7 @@ The Editor.js file has three different selection functions which we had to comme
 We set the position of the camera in the Viewport.js file in the signals.cameraChanged.add(). You can get
 the camera look at vector by using [vector.applyQuaternion](http://threejs.org/docs/#Reference/Math/Vector3) and [camera.quaternion](http://threejs.org/docs/#Reference/Math/Quaternion). We subtract the cameras look at vector multiplied by a constant (in our case a 10) from the cameras current position.
 We do that for x, y and z values and set them as the new position values of our scene light by using position.set().
-The default position of the light also needs a small change. We have to add a constant to the z position to position the light behind the camera.
+The default position of our light found in the Loader.js file also needs a small change. We have to add a constant to the z axis to position the light behind the camera.
 
 #TO-DO
 1. uporaba različnih senčilnikov
