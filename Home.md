@@ -42,7 +42,7 @@ The rotation is handled similar to the movement except we use the updateRotation
 
 ## Object rotation
 We used the code from [here](https://github.com/defmech/Three.js-Object-Rotation-with-Quaternion) in combination with our own code to get the object rotation. First we define all the needed variables. Then we handle the onMouseDown event by changing the state to ROTATE and setting the start point of our mouse and our path. We get the rotation start and end point with the projectOnTrackabll function. When the mouse moves we call the handleRotation function.Here we calculate all the needed rotations and the end point of our dragging (for this frame). We have to multiply the rotation matrix of our camera (RC) with our newly calculated rotation matrix for the object (R) and the inverse rotation matrix of the camera (INVRC) So the final equation looks like this: (RC)*(R)*(INVRC). We have to do this so we rotate the object relative to the cameras view of the object. In our code we use [quaternions ](http://threejs.org/docs/#Reference/Math/Quaternion) because we don't want to encounter the gimbal lock.
-> (projectOnTrackball and rotateMatrix explanation needed)
+> projectOnTrackball and rotateMatrix explanation needed. You can find more info on mirroring 2D mouse movement in to 3D rotation on [this link](http://www.quantimegroup.com/solutions/pages/Article/Article.html)
 
 #TO-DO
 1. uporaba različnih senčilnikov
