@@ -31,14 +31,14 @@ When the user clicks the reset button we check if the sceneObject variable is se
 ### Start rotation of model
 The start rotation of the model is -132.5° on Y axis and -45° on the Z axis.
 
-### Camera movement and rotation
+## Camera movement and rotation
 For the camera movement we changed the EditorControls.js file. 
-# Movement
+### Movement
 We implemented a part of FlyControls.js found in the examples for the camera movement. First we defined the moveState, moveVector and rotationVector variables. Then we added the keydown and keyup event listeners and defined the functions for handlinng keydown and keyup events (they set the variables depending on the pressed key and call updateMovementVector and updateRotationVector functions. The updateMovementVector function calls the scope.pan function and gives it a Vector3 variable with movement directions for x, y and z coordinates.
-# Rotation
+### Rotation
 The rotation is handled similar to the movement except we use the updateRotationVector function for the rotation of the camera. And use the function rotateOnAxis to set the rotation for a given axis. 
 
-### Object rotation
+## Object rotation
 
 
 #TO-DO
