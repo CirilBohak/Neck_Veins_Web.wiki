@@ -40,7 +40,8 @@ The rotation is handled similar to the movement except we use the updateRotation
 
 ## Object rotation
 We used the code from [here](https://github.com/defmech/Three.js-Object-Rotation-with-Quaternion) in combination with our own code to get the object rotation. First we define all the needed variables. Then we handle the onMouseDown event by changing the state to ROTATE and setting the start point of our mouse and our path. We get the rotation start and end point with the projectOnTrackabll function.
-> (projectOnTrackball explanation needed) <
+> (projectOnTrackball explanation needed)
+
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
