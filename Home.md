@@ -24,11 +24,14 @@ the camera look at vector by using [vector.applyQuaternion](http://threejs.org/d
 We do that for x, y and z values and set them as the new position values of our scene light by using position.set().
 The default position of our light found in the Loader.js file also needs a small change. We have to add a constant to the z axis to position the light behind the camera.
 
+
+### Resetting the camera
+When the user clicks the reset button we check if the sceneObject variable is set. If it's not set we notify the user that he needs to import an object. If there is an object in the scene we dispatch the editor signal cameraReset defined in Viewport.js. It's a simple function that sets the cameras position to the primary position when the editor loads, and the look at vector to the coordinates (0,0,0). We also have to set the scene light position behind the camera and the rotation to the same rotation as the camera. 
+
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
 3. možnost premikanja kamere kot v desktop appu.
 4. handlanje shortcuts
-5. gumb za reset kamere
 6. rotiraj model v takšen položaj kot v desktop appu
-7. poglej kako deluje pretvorba volumetričnih podatkov v OBJ-je.
+7. loadanje mhd/raw datotek
