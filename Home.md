@@ -44,6 +44,5 @@ The rotation is handled similar to the movement except we use the updateRotation
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
-3. možnost premikanja kamere kot v desktop appu.
 4. handlanje shortcuts
 5. loadanje mhd/raw datotek
