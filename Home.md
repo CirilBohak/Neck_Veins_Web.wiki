@@ -28,10 +28,12 @@ The default position of our light found in the Loader.js file also needs a small
 ### Resetting the camera
 When the user clicks the reset button we check if the sceneObject variable is set. If it's not set we notify the user that he needs to import an object. If there is an object in the scene we dispatch the editor signal cameraReset defined in Viewport.js. It's a simple function that sets the cameras position to the primary position when the editor loads, and the look at vector to the coordinates (0,0,0). We also have to set the scene light position behind the camera and the rotation to the same rotation as the camera. 
 
+### Start rotation of model
+The start rotation of the model is -132.5° on Y axis and -45° on the Z axis.
+
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
 3. možnost premikanja kamere kot v desktop appu.
 4. handlanje shortcuts
-6. rotiraj model v takšen položaj kot v desktop appu
-7. loadanje mhd/raw datotek
+5. loadanje mhd/raw datotek
