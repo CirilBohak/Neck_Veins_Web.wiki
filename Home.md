@@ -47,7 +47,5 @@ We used the code from [here](https://github.com/defmech/Three.js-Object-Rotation
 #TO-DO
 1. uporaba različnih senčilnikov
 2. možnost implementacije subdiv-a, ki je v originalni aplikacij
-3. handlanje shortcuts
-4. loadanje mhd/raw datotek
 5. premikanje/rotiranje kamere z uporabo uporabniškega vmesnika
 6. prenova uporabniškega vmesnika
